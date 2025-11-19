@@ -1,0 +1,7 @@
+mcp
+python-dotenv
+feedparser
+yfinance
+groq
+aiohttp
+streamlit
