@@ -1,30 +1,53 @@
-# 1️⃣ Navigate to your project folder
-cd C:\Finance_mcp
+# 🏦 AI Finance Dashboard (MCP + Groq)
 
-# 2️⃣ Initialize git
-git init
+A dynamic, AI-powered finance dashboard that fetches **financial news**, **stock prices**, and **company information** for any company, stock ticker, or financial topic using **FastMCP** and **Groq API**. Built with **Python** and **Streamlit** for an interactive UI.
 
-# 3️⃣ Create a basic README.md
-echo "# AI Finance Dashboard (MCP + Groq)" > README.md
-echo "This project is a dynamic AI-powered finance dashboard using FastMCP and Groq API." >> README.md
-echo "" >> README.md
-echo "## Features" >> README.md
-echo "- Fetch latest finance news for any company, stock, or topic" >> README.md
-echo "- Get latest stock prices" >> README.md
-echo "- View company profiles" >> README.md
-echo "- Streamlit dashboard UI" >> README.md
+---
 
-# 4️⃣ Add all files to Git
-git add .
+## 🚀 Features
 
-# 5️⃣ Commit files
-git commit -m "Initial commit - AI Finance Dashboard"
+- Fetch **latest finance news** for any company or topic
+- Get **real-time stock prices**
+- View **company profiles** (sector, industry, website, etc.)
+- Dynamic **Streamlit dashboard** for easy search and visualization
+- Powered by **FastMCP** for tool orchestration and **Groq** for AI-driven responses
 
-# 6️⃣ Add GitHub remote 
-git remote add origin https://github.com/AritriPodder2210/Finance_MCP_Server.git
+---
 
-# 7️⃣ Set main branch
-git branch -M main
+## Installation
 
-# 8️⃣ Push to GitHub
-git push -u origin main
+1. Clone the repository:
+
+```bash
+git clone https://github.com/AritriPodder2210/Finance_MCP_Server.git
+cd Finance_MCP_Server
+2.create and activate virtual environment
+python -m venv venv
+
+# Windows
+venv\Scripts\activate
+
+# macOS/Linux
+source venv/bin/activate
+3.install dependencies
+pip install -r requirements.txt
+4.Create a .env file and add your Groq API key:
+GROQ_API_KEY=your_groq_api_key_here
+
+## usage
+1️. Start the MCP server
+python finance_server.py
+2. Launch the Streamlit dashboard
+streamlit run dashboard.py
+
+## Project Structure
+Finance_MCP_Server/
+├── finance_server.py      # MCP server with Groq tools
+├── client.py              # Optional client for direct testing
+├── streamlit_app.py       # Streamlit dashboard UI
+├── requirements.txt       # Python dependencies
+├── .env                   # Groq API key
+└── README.md
+
+
+
